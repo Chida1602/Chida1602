@@ -62,7 +62,6 @@
   <img src="https://img.shields.io/badge/GitHub-121011?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=black" />
-  <img src="https://img.shields.io/badge/Confluence-172BF4?style=flat-square&logo=confluence&logoColor=white" />
 </p>
 
 ---
