@@ -19,8 +19,8 @@
 
 ## 👨‍💻 About Me
 
-- 🏥 **3+ years** building enterprise **healthcare** applications at **Dedalus**
-- ⚙️ Specializing in **Angular, TypeScript, Java, Spring Boot, Quarkus & Microservices**
+- 🏥 **3.5 + years** building enterprise **healthcare** applications at **Dedalus**
+- ⚙️ Specializing in **Angular, TypeScript, Java, Quarkus, sql & Microservices**
 - 🧩 Passionate about designing **scalable applications, clean architecture**, and delivering maintainable software solutions
 - 🌱 Currently expanding my expertise in **Advanced Angular, Kubernetes, System Design, Cloud, and CI/CD**
 - 🔗 Portfolio → [chidanand-portfolio.vercel.app](https://chidanand-portfolio.vercel.app/)
