@@ -171,22 +171,6 @@ Building practical applications that combine Angular interfaces with relational 
 
 ---
 
-## 📚 Currently Learning
-
-I'm continuously improving my engineering fundamentals and expanding my full-stack capabilities.
-
-- [ ] Advanced Angular Architecture and Performance
-- [ ] Java Programming and Problem Solving
-- [ ] Spring Boot and Quarkus
-- [ ] SQL and Database Optimization
-- [ ] Data Structures and Algorithms
-- [ ] System Design — HLD & LLD
-- [ ] Operating Systems and Computer Networks
-- [ ] Docker, Kubernetes and CI/CD
-- [ ] Cloud and Distributed Systems
-
----
-
 ## 🏆 Achievements & Recognition
 
 - 🏅 Recognized with a **R&R Award** for contributions at work.
