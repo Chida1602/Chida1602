@@ -1,4 +1,5 @@
-&#x20;\<div align="center">
+
+<div align="center">
 
 # Hi, I'm Chidanand M. 👋
 
@@ -6,9 +7,14 @@
 
 **Building scalable, maintainable and high-performance applications.**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Angular+%7C+Java+%7C+Spring+Boot;Building+Scalable+Healthcare+Applications)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Full+Stack+Software+Engineer;Angular+%7C+TypeScript+%7C+Java;Spring+Boot+%7C+Quarkus+%7C+SQL;Building+Enterprise+Healthcare+Solutions)](https://git.io/typing-svg)
 
-\</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://chidanand-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-chidanand/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chida1602)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maasandramchidanand@gmail.com)
+
+</div>
 
 ---
 
@@ -34,48 +40,48 @@ I enjoy solving engineering problems, building reusable components, improving ap
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge\&logo=reactivex\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge&logo=ngrx&logoColor=white](https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge\&logo=ngrx\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge\&logo=sass\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white" />
+  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge&logo=ngrx&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white](https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge\&logo=quarkus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge" />
+</p>
 
 ### Databases
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
 
 ### Testing, DevOps & Tools
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=black](https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge\&logo=cypress\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white](https://img.shields.io/badge/Nginx-009639?style=for-the-badge\&logo=nginx\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge\&logo=jira\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+</p>
 
 ---
 
@@ -103,7 +109,7 @@ Working on enterprise healthcare applications with a focus on frontend developme
 
 ### 1. Mastering SQL
 
-
+[![Repository](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Chida1602/mastering-sql)
 
 A structured SQL learning and practice repository documenting database concepts, hands-on queries and interview preparation.
 
@@ -151,17 +157,17 @@ Building practical applications that combine Angular interfaces with relational 
 
 ## 🧠 Engineering Knowledge
 
-| Area                  | Concepts                                                             |
-| --------------------- | -------------------------------------------------------------------- |
-| Frontend Architecture | Component-based architecture, reusable components, lazy loading      |
-| Angular               | Dependency Injection, Lifecycle Hooks, Signals, RxJS, Reactive Forms |
-| State Management      | Observables, Subjects, NgRx                                          |
-| Backend               | OOP, Java, REST API development                                      |
-| Architecture          | Microservices, layered architecture, clean code                      |
-| Database              | Joins, CTEs, Views, Window Functions, Query Optimization             |
-| Security              | JWT, Authentication, Authorization                                   |
-| Testing               | Cypress, E2E Testing                                                 |
-| DevOps                | Git, Docker, CI/CD fundamentals                                      |
+| Area | Concepts |
+|---|---|
+| Frontend Architecture | Component-based architecture, reusable components, lazy loading |
+| Angular | Dependency Injection, Lifecycle Hooks, Signals, RxJS, Reactive Forms |
+| State Management | Observables, Subjects, NgRx |
+| Backend | OOP, Java, REST API development |
+| Architecture | Microservices, layered architecture, clean code |
+| Database | Joins, CTEs, Views, Window Functions, Query Optimization |
+| Security | JWT, Authentication, Authorization |
+| Testing | Cypress, E2E Testing |
+| DevOps | Git, Docker, CI/CD fundamentals |
 
 ---
 
@@ -189,37 +195,54 @@ I'm continuously improving my engineering fundamentals and expanding my full-sta
 
 ---
 
+## 🏅 GitHub Achievements
+
+<div align="center">
+
+  <a href="https://github.com/Chida1602?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My_Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
+
+  <a href="https://github.com/Chida1602?tab=stars">
+    <img src="https://img.shields.io/badge/View-Starred_Projects-yellow?style=for-the-badge&logo=github" />
+  </a>
+
+</div>
+
+---
+
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Chida1602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Chida1602\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Chida1602&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
 
-\<img width="49%" src="[https://streak-stats.demolab.com?user=Chida1602&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Chida1602\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://streak-stats.demolab.com?user=Chida1602&theme=tokyonight&hide_border=true" />
 
-\<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Chida1602&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Chida1602\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chida1602&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Chida1602&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Chida1602\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Chida1602&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph" />
 
-\</div>
+</div>
+
 
 ---
 
-## 🏅 GitHub Trophies
+## 🏆 GitHub Trophies
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Chida1602&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6](https://github-profile-trophy.vercel.app/?username=Chida1602\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&column=6)" width="100%" />
+  <img src="https://icon.mzrdev.com/trophy?username=Chida1602" width="100%" alt="GitHub Trophies"/>
 
-\</div>
+</div>
 
 ---
 
@@ -227,16 +250,29 @@ I'm continuously improving my engineering fundamentals and expanding my full-sta
 
 I'm always interested in connecting with developers, learning new technologies and discussing software engineering.
 
-\<p align="center">   \<a href="[https://chidanand-portfolio.vercel.app/](https://chidanand-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/m-chidanand/](https://www.linkedin.com/in/m-chidanand/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:maasandramchidanand\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Chida1602](https://github.com/Chida1602)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://chidanand-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/m-chidanand/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:maasandramchidanand@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Chida1602">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💡 "Great software is built through continuous learning, thoughtful engineering and consistent execution."
 
-
+![Profile Views](https://komarev.com/ghpvc/?username=Chida1602&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS)
 
 **Thanks for visiting my profile! Happy Coding! 🚀**
 
-\</div>
+</div>
