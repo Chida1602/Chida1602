@@ -146,7 +146,6 @@ Building practical applications that combine Angular interfaces with relational 
 **Focus areas:**
 
 - CRUD operations
-- Form validation
 - Data tables and filtering
 - Relational database design
 - SQL queries and reporting
