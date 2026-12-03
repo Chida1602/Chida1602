@@ -148,7 +148,6 @@ Building practical applications that combine Angular interfaces with relational 
 - CRUD operations
 - Data tables and filtering
 - Relational database design
-- SQL queries and reporting
 
 **Tech:** Angular | TypeScript | SQL
 
