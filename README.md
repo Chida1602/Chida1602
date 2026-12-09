@@ -145,6 +145,7 @@ Building practical applications that combine Angular interfaces with relational 
 
 **Tech:** Angular | TypeScript | SQL
 
+
 ---
 
 ## 🧠 Engineering Knowledge
