@@ -143,9 +143,6 @@ A reusable Angular component library focused on building consistent, maintainabl
 
 Building practical applications that combine Angular interfaces with relational database concepts to strengthen full-stack development skills.
 
-**Tech:** Angular | TypeScript | SQL
-
-
 ---
 
 ## 🧠 Engineering Knowledge
