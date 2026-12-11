@@ -142,7 +142,6 @@ A reusable Angular component library focused on building consistent, maintainabl
 ### 3. Angular + SQL Applications
 
 Building practical applications that combine Angular interfaces with relational database concepts to strengthen full-stack development skills.
-
 ---
 
 ## 🧠 Engineering Knowledge
