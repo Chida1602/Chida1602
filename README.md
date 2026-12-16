@@ -139,8 +139,6 @@ A reusable Angular component library focused on building consistent, maintainabl
 
 **Tech:** Angular | TypeScript | SCSS | Nx
 
-### 3. Angular + SQL Applications
-
 ---
 
 ## 🧠 Engineering Knowledge
