@@ -160,7 +160,7 @@ A reusable Angular component library focused on building consistent, maintainabl
 ## 🏆 Achievements & Recognition
 
 - 🏅 Recognized with a **R&R Award** for contributions at work.
-- 🌟 Nominated twice for the **DNA Core Excellence Award**.
+- 🌟 Nominated trice for the **DNA Core Excellence Award**.
 - 📄 Published research paper at **IEEE ICOEI 2023** on CNN-based real-time driver alertness detection using computer vision and facial landmarks.
 
 ---
