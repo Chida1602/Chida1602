@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Chidanand M. 👋
+# Hi, I'm M Chidanand. 👋
 
 ### Full Stack Developer | Angular Specialist | Enterprise Healthcare
 
