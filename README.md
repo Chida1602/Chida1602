@@ -151,7 +151,6 @@ A reusable Angular component library focused on building consistent, maintainabl
 | Backend | OOP, Java, REST API development |
 | Architecture | Microservices, layered architecture, clean code |
 | Database | Joins, CTEs, Views, Window Functions, Query Optimization |
-| Security | JWT, Authentication, Authorization |
 | Testing | Cypress, E2E Testing |
 | DevOps | Git, Docker, CI/CD fundamentals |
 
